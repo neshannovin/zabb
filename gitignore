@@ -1,0 +1,13 @@
+# Shavix – never commit signing material
+*.jks
+*.keystore
+key.properties
+android/key.properties
+keystore-base64.txt
+# Flutter
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+# PocketBase local data
+server/pb_data/
